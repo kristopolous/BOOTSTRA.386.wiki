@@ -1,1 +1,1 @@
-Welcome to the BOOTSTRA.386 wiki!
+The links on the right will help you.
