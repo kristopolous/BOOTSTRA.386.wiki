@@ -1,1 +1,1 @@
-The links on the right will help you.
+The links on the right will help you. Especially the [DOS tutorial](https://github.com/kristopolous/BOOTSTRA.386/wiki/DOS-Terminal-Capability-Tutorial)
