@@ -80,7 +80,7 @@ Then there were double versions of them, for example, &#9574; or &#9567;.
 
 The important thing here is that because these were characters, you didn't get clean backgrounds using them. Here's an example:
 
-<img src=http://techpubs.sgi.com/library/dynaweb_docs/0530/SGI_EndUser/books/SWin_UG/sgi_html/figures/57a.exitdosedit.gif>
+<img src=https://9ol.es/tmp/57a.exitdosedit.gif>
 
 
 So this means that when drawing a box, if we are using a different color background, it has to overflow a bit in order to be accurate.
